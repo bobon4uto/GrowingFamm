@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DLLModTake2.vcxproj" Id="94413f3a-47f4-4a58-a62d-36b9856c394b" />
+</Solution>

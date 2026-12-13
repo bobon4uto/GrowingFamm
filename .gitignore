@@ -1,0 +1,11 @@
+DLLModTake2
+SDK
+x64
+Assertions.inl
+NameCollisions.inl
+PropertyFixup.hpp
+SDK.hpp
+SDKTest.py
+UnrealContainers.hpp
+UtfN.hpp
+.vs
