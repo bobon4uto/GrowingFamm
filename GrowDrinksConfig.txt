@@ -1,0 +1,5 @@
+base_scale=0.5
+starting_offset=0.100098
+offset_per_scale=100.0
+scale_per_alc_point=0.03
+scale_approach_speed=0.01
